@@ -7,7 +7,7 @@
 ### Browser-Based Smart Contract Development Environment for VDChain
 
 [![Live](https://img.shields.io/badge/Status-Live-22C55E?style=for-the-badge)](https://remix.vdscan.io)
-[![Chain](https://img.shields.io/badge/Chain%20ID-882022-3B82F6?style=for-the-badge)](https://vdscan.io)
+[![Chain](https://img.shields.io/badge/Chain%20ID-882026-3B82F6?style=for-the-badge)](https://vdscan.io)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.x-8B5CF6?style=for-the-badge)](https://remix.vdscan.io)
 [![Remix](https://img.shields.io/badge/Powered%20by-Remix%20IDE-F59E0B?style=for-the-badge)](https://remix.vdscan.io)
 
@@ -19,7 +19,7 @@
 
 ## Overview
 
-VDForge is the official browser-based smart contract development environment for VDChain Mainnet (Chain ID: 882022). Built on the industry-standard Remix IDE and customized under the VDChain brand, VDForge provides a zero-setup, fully-featured Solidity development environment accessible from any browser — no installation required.
+VDForge is the official browser-based smart contract development environment for VDChain Mainnet (Chain ID: 882026). Built on the industry-standard Remix IDE and customized under the VDChain brand, VDForge provides a zero-setup, fully-featured Solidity development environment accessible from any browser — no installation required.
 
 Developers can write, compile, test, and deploy smart contracts directly to VDChain Mainnet or any EVM-compatible network without leaving the browser. All Remix IDE features are fully supported including plugin system, import URLs, multi-version Solidity compiler, debugger, and static analysis tools.
 
@@ -124,7 +124,7 @@ contract MyToken is ERC20, Ownable {
 **Step 5 — Deploy to VDChain**
 - Go to **Deploy & Run** tab
 - Set **Environment** to `Injected Provider - MetaMask`
-- Ensure MetaMask is on **VDChain** (Chain ID: 882022)
+- Ensure MetaMask is on **VDChain** (Chain ID: 882026)
 - Enter constructor parameters
 - Click **Deploy** and confirm in MetaMask
 
@@ -160,7 +160,7 @@ import "https://raw.githubusercontent.com/VDChain/smart-contracts/main/contracts
 ### MetaMask — Add VDChain
 Network Name: VDChain
 RPC URL:      https://rpc.vdscan.io
-Chain ID:     882022
+Chain ID:     882026
 Symbol:       VDC
 Explorer:     https://vdscan.io
 
@@ -253,7 +253,7 @@ contract VDNFT is ERC721URIStorage, Ownable {
 | Parameter | Value |
 |-----------|-------|
 | Chain Name | VDChain Mainnet |
-| Chain ID | 882022 |
+| Chain ID | 882026 |
 | EVM Version | Paris / Shanghai compatible |
 | Max Solidity | 0.8.20 (recommended) |
 | RPC URL | https://rpc.vdscan.io |
@@ -276,6 +276,6 @@ contract VDNFT is ERC721URIStorage, Ownable {
 
 <div align="center">
 
-**Built on VDChain Mainnet · Chain ID: 882022 · Powered by VDC**
+**Built on VDChain Mainnet · Chain ID: 882026 · Powered by VDC**
 
 </div>
